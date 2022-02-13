@@ -6,3 +6,7 @@ Some convenient factory methods are introduced to create Immutable List, Set, Ma
 Java 8 brought us default methods on interfaces. We can provide method implementation in Interfaces using Default and Static methods. However we cannot create private methods in Interfaces. To avoid redundant code and more re-usability, private methods is introduced in Java SE 9 Interfaces. From Java SE 9 onwards, we can write private and private static methods too in an interface using a ‘private’ keyword: [Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java9/PrivateInterfaceMethods.java)
 ### Java Stream New Methods
 In Java9, new stream methods are introduced like 'takeWhile', 'dropWhile', 'iterate' and some Optional methods: [Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java9/StreamNewMethods.java)
+### Java Modules
+* java --list-modules: Shows the list of the modules that are available in the environment.
+* className.class.getModule(): It returns "unnamed module" if you don't give a name to this class.
+* jar -f a.jar -d: The d option in the "jar" command gives you the "automatic" name of the module which the jar belongs to
