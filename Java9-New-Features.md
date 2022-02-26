@@ -10,3 +10,19 @@ In Java9, new stream methods are introduced like 'takeWhile', 'dropWhile', 'iter
 * java --list-modules: Shows the list of the modules that are available in the environment.
 * className.class.getModule(): It returns "unnamed module" if you don't give a name to this class.
 * jar -f a.jar -d: The d option in the "jar" command gives you the "automatic" name of the module which the jar belongs to
+* The "module-info.java" file is created in the root of the source folder like "src", "src/main/java".
+* If your module requires to have another module, you need to define such below in the "module-info.java" file:
+```
+module first {
+   // Requires the second module	
+   requires second;
+}
+```
+* When the module exports a package to other modules, you need to define such below in the "module-info.java" file:
+```
+module second {
+   // Exports the "com.ilkerkonar.second" package
+   exports com.ilkerkonar.second;
+}
+```
+
