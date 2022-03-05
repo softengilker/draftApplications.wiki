@@ -20,4 +20,6 @@ var emptyList = null; // error: variable initializer is 'null'
 
 It is used to get the value of this Optional instance if present. If there is no value present in this Optional instance, then this method throws the exception generated from the specified supplier.
 
+### APIs for Creating Unmodifiable Collections
 
+New methods _toUnmodifiableList_, _toUnmodifiableSet_, and _toUnmodifiableMap_ have been added to the Collectors class in the Stream package. These allow the elements of a Stream to be collected into an unmodifiable collection. Any attempt to modify such a collection would result in java.lang.UnsupportedOperationExceptionruntime exception.
