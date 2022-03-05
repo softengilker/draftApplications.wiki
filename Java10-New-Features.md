@@ -15,3 +15,9 @@ var n; // error: cannot use 'var' on variable without initializer
 ```
 var emptyList = null; // error: variable initializer is 'null'
 ```
+
+### Optional.orElseThrow() Method
+
+It is used to get the value of this Optional instance if present. If there is no value present in this Optional instance, then this method throws the exception generated from the specified supplier.
+
+
