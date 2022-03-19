@@ -1,2 +1,5 @@
 ### Java11 Release Date
 September 25, 2018
+
+**Java 11 is the first long-term support (LTS) release after Java 8**. Oracle also stopped supporting Java 8 in January 2019. As a result, many of the java developers will upgrade to Java 11.
+
