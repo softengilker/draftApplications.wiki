@@ -19,7 +19,9 @@ The java.util.Collection interface contains a new default _toArray_ method. It m
 
 Java 11 adds support for using the local variable syntax (var keyword) in lambda parameters. We can make use of this feature to apply modifiers to our local variables, like defining a type annotation. [Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java11/LocalVariableSyntaxForLambda.java)
 
+### Running Java Files
 
+We don't need to compile the Java source files with _javac_ explicitly anymore, we can directly run the file using _java_ command.
 
 
 
