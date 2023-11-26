@@ -47,6 +47,54 @@ The example usage of teeing collector is counting an average from a set of numbe
 
 [Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java12/Java12TeeingCollector.java)
 
+### Switch Expressions (Preview)
+
+New switch statements are more compact and readable. They also remove the need for break statements. we can assign a switch statement directly to the variable:
+
+```
+typeOfDay = switch (dayOfWeek) {
+    case MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY -> "Working Day";
+    case SATURDAY, SUNDAY -> "Day Off";
+};
+```
+
+It’s also possible to execute code in switch expressions without returning any value. More complex logic should be wrapped with curly braces
+
+```
+switch (dayOfWeek) {
+    case MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY -> System.out.println("Working Day");
+    case SATURDAY, SUNDAY -> {
+       // More code here.    
+       System.out.println("Day Off");
+    }
+}
+```
+
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java12/Java12PreviewSwitchExpression.java)
+
+### Pattern Matching for instanceof (Preview)
+
+With Java 12, we can declare the new type-casted variable directly in the InstanceOf statement.
+
+Old InstanceOf:
+
+```
+if (obj instanceof String) {
+    String s = (String) obj;
+    // use s in your code from here
+}
+```
+
+The new way is :
+
+```
+if (obj instanceof String s) {
+    // can use s directly here
+} 
+```
+
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java12/Java12PreviewPatternMatchingForInstanceOf.java)
+
 
 
 
