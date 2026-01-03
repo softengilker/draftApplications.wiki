@@ -18,6 +18,8 @@ String json = """
         """;
 ```
 
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java13/Java13TextBlocks.java)
+
 ### Switch Expressions
 
 The **yield** statement is introduced in Java 13. The **yield** is needed when a switch case uses a block { ... }
@@ -37,6 +39,8 @@ int result = switch (day) {
 };
 ```
 
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java13/Java13SwitchExpressions.java)
+
 ### New Methods in String Class for Text Blocks
 
 Three new String class methods are introduced to manipulate the text blocks
@@ -54,3 +58,5 @@ String s = """
         You are %d years old.
         """.formatted("Ilker", 42);
 ```
+
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java13/Java13NewStringTextBlockMethods.java)
