@@ -66,6 +66,8 @@ Java 14 introduced pattern matching for `instanceof` as a preview feature.
 * Variable is automatically cast when condition passes
 * Scope is limited to the true branch
 
+[Code](https://github.com/softengilker/draftApplications/blob/master/JavaFeatures/src/main/java/com/ilkerkonar/newjavafeatures/java14/Java14PatternMatchingForInstanceOf.java)
+
 ---
 
 ### 4. Helpful NullPointerExceptions
